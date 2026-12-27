@@ -7,6 +7,8 @@ The package bundles upstream's release cross-compiled for FreeBSD (no fork; one 
 [architecture](docs/architecture.md)), exposes all of Warpgate's settings in the OPNsense GUI, generates `warpgate.yaml`
 from them and runs Warpgate as a service. Targets, users, roles and recordings are managed in Warpgate's own admin UI.
 
+Read [how it was packaged, from the FreeBSD build to automatic updates](https://me.l7i3.dev/posts/os-warpgate/).
+
 ## Install on OPNsense
 
 On the router, as root, add the repository (config + signing key):
